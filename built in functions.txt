@@ -1,0 +1,126 @@
+case converstion of inbuilt functions
+
+
+string built in functions:
+input: a='pesii'
+a=a.upper()
+#PESII
+
+input: a='PESII'
+a=a.lower()
+#pesii
+
+input: s='a'
+print(s.islower()) #True
+
+if s.islower():  #True
+        print("it is an lower string")
+print(s.isupper())  
+
+
+input: a="Sravani Kumar"
+print(s.swapcase()) 
+
+output:
+"Sravan kUMAR"
+
+I/P: "Sravan"
+
+s.capitalize()
+
+o/p:"Sravan"
+
+s.title()
+
+o/p:
+"Sravan Kumar"
+
+
+
+
+ex:a="today i come to 4th floor"
+a=a.lower()
+print("lower :",a)
+a=a.upper()
+print("upper :",a)
+b="Pesii kUMAR"
+print("swap case: ",b.swapcase())
+a=a.capitalize()
+print("capitalize: ",a)
+a=a.title()
+print("title :",a)
+
+
+trimming and replace built in function.
+
+s="   Sravan   "
+s=s.strip()
+
+#"sravan"
+
+
+s="     Sravan     "
+s=s.lstrip()
+#"sravan      "
+
+s="      Sravan     "
+s=s.rstrip()
+#"     strip"
+
+
+
+s="iam a java trainer"
+s=s.replace("java","python")
+
+#"iam a python trainer"
+
+
+searching builtin functions:
+
+
+s="Sravan"
+print(s.find("v")
+
+#3
+print(s.find("z")
+
+#-1
+
+s="Sravan"
+print(s.rfind("a"))
+
+#4
+
+
+s="Sravan"
+s.count("a")
+
+#2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
